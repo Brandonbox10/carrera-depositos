@@ -1,0 +1,12 @@
+{
+  "name": "carrera-depositos",
+  "version": "1.0.0",
+  "description": "Servidor para carrera de depósitos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
