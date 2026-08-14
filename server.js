@@ -9,11 +9,23 @@ app.get("/", (req, res) => {
   res.send("Servidor de carrera de depósitos funcionando");
 });
 
-app.post("/postback", (req, res) => {
-  console.log("Postback recibido:", req.body);
+app.get("/postback", (req, res) => {
+  console.log("GET recibido:", req.query);
+
   res.json({
     ok: true,
-    message: "Postback recibido"
+    method: "GET",
+    data: req.query
+  });
+});
+
+app.post("/postback", (req, res) => {
+  console.log("POST recibido:", req.body);
+
+  res.json({
+    ok: true,
+    method: "POST",
+    data: req.body
   });
 });
 
